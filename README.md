@@ -50,7 +50,6 @@ Currently pursuing competitive programming on Codeforces with a target of Specia
 
 <div align="center">
 
-### https://portfolio2-flax-tau.vercel.app/ 🚀
 *Dive deeper into my live demos, system architectures, and complete project history.*
 
 [![View Portfolio](https://img.shields.io/badge/View_Full_Portfolio-portfolio2--flax--tau.vercel.app-A855F7?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio2-flax-tau.vercel.app/)
