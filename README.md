@@ -15,7 +15,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio2--flax--tau.vercel.app-A855F7?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio2-flax-tau.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-devakashkumar.vercel.app-A855F7?style=for-the-badge&logo=vercel&logoColor=white)](https://devakashkumar.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akashkumardev-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akashkumardev)
 [![Email](https://img.shields.io/badge/Gmail-theprimeskyy%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:theprimeskyy@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-devakashkumar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devakashkumar)
@@ -52,7 +52,7 @@ Currently pursuing competitive programming on Codeforces with a target of Specia
 
 *Dive deeper into my live demos, system architectures, and complete project history.*
 
-[![View Portfolio](https://img.shields.io/badge/View_Full_Portfolio-portfolio2--flax--tau.vercel.app-A855F7?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio2-flax-tau.vercel.app/)
+[![View Portfolio](https://img.shields.io/badge/View_Full_Portfolio-devakashkumar.vercel.app-A855F7?style=for-the-badge&logo=vercel&logoColor=white)](https://devakashkumar.vercel.app/)
 
 </div>
 
