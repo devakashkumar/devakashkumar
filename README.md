@@ -49,10 +49,10 @@ Currently pursuing competitive programming on Codeforces with a target of Specia
 
 <div align="center">
 
-### 🚀 [Explore My Interactive Portfolio](https://devakashkumar.netlify.app/) 🚀
+### https://portfolio-theprimeskyy-8040s-projects.vercel.app/ 🚀
 *Dive deeper into my live demos, system architectures, and complete project history.*
 
-[![View Portfolio](https://img.shields.io/badge/View_Full_Portfolio-devakashkumar.netlify.app-A855F7?style=for-the-badge&logo=netlify&logoColor=white)](https://devakashkumar.netlify.app/)
+[![View Portfolio](https://img.shields.io/badge/View_Full_Portfolio-devakashkumar.netlify.app-A855F7?style=for-the-badge&logo=netlify&logoColor=white)](https://portfolio-theprimeskyy-8040s-projects.vercel.app/)
 
 </div>
 
