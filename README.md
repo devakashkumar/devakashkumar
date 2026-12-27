@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C3483,50:7D3C98,100:1A5276&height=200&section=header&text=AKASH%20KUMAR&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Python%20Developer%20%7C%20AI%2FML%20Engineer%20%7C%20Backend%20Architect&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
@@ -14,7 +15,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-devakashkumar.netlify.app-A855F7?style=for-the-badge&logo=netlify&logoColor=white)](https://devakashkumar.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio2--flax--tau.vercel.app-A855F7?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio2-flax-tau.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akashkumardev-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akashkumardev)
 [![Email](https://img.shields.io/badge/Gmail-theprimeskyy%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:theprimeskyy@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-devakashkumar-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/devakashkumar)
@@ -49,10 +50,10 @@ Currently pursuing competitive programming on Codeforces with a target of Specia
 
 <div align="center">
 
-### https://portfolio-theprimeskyy-8040s-projects.vercel.app/ 🚀
+### https://portfolio2-flax-tau.vercel.app/ 🚀
 *Dive deeper into my live demos, system architectures, and complete project history.*
 
-[![View Portfolio](https://img.shields.io/badge/View_Full_Portfolio-devakashkumar.netlify.app-A855F7?style=for-the-badge&logo=netlify&logoColor=white)](https://portfolio-theprimeskyy-8040s-projects.vercel.app/)
+[![View Portfolio](https://img.shields.io/badge/View_Full_Portfolio-portfolio2--flax--tau.vercel.app-A855F7?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio2-flax-tau.vercel.app/)
 
 </div>
 
@@ -368,3 +369,4 @@ current_focus:
     - AI/ML research and applied engineering roles
     - Open source collaboration on Python / FastAPI / ML projects
     - Freelance product builds
+```
